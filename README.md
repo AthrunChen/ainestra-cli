@@ -6,17 +6,27 @@ Zero-dependency one-command configurator for **Codex CLI / Desktop App**, **Clau
 - Protocol-safe: strips accidental `/v1` suffixes for Claude Code (`ANTHROPIC_BASE_URL`) and sets `wire_api = "responses"` for Codex.
 - Verification built in: run `--verify` to test zero-cost `GET /v1/models` connectivity immediately.
 
-## Usage
+## Usage (Zero Dependencies, Node >= 18)
+
+Run directly from GitHub via `npx`:
 
 ```bash
 # Configure Codex CLI & Desktop App (~/.codex/config.toml & ~/.codex/auth.json)
-npx -y @ainestracloud/cli --client codex --key "$AINESTRA_API_KEY" --verify
+npx -y github:AthrunChen/ainestra-cli --client codex --key "$AINESTRA_API_KEY" --verify
 
 # Configure Claude Code (~/.claude/settings.json, without trailing /v1)
-npx -y @ainestracloud/cli --client claude --key "$AINESTRA_API_KEY"
+npx -y github:AthrunChen/ainestra-cli --client claude --key "$AINESTRA_API_KEY"
 
 # Preview configuring all three clients without writing to disk
-npx -y @ainestracloud/cli --client all --key "$AINESTRA_API_KEY" --dry-run
+npx -y github:AthrunChen/ainestra-cli --client all --key "$AINESTRA_API_KEY" --dry-run
+```
+
+Or clone and run locally:
+
+```bash
+git clone https://github.com/AthrunChen/ainestra-cli.git
+cd ainestra-cli
+node ./bin/ainestra-cli.mjs --client all --key "$AINESTRA_API_KEY" --dry-run
 ```
 
 ## Links
