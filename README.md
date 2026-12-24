@@ -42,3 +42,10 @@ node ./bin/ainestra-cli.mjs --client all --key "$AINESTRA_API_KEY" --dry-run
 - Official Website: [https://ainestracloud.com/](https://ainestracloud.com/?utm_source=github&utm_medium=oss&utm_campaign=ainestra-cli) ([简体中文](https://ainestracloud.com/zh-hans/?utm_source=github&utm_medium=oss&utm_campaign=ainestra-cli))
 - Client Setup Guides: [https://ainestracloud.com/apps/](https://ainestracloud.com/apps/?utm_source=github&utm_medium=oss&utm_campaign=ainestra-cli)
 - Documentation: [https://docs.ainestracloud.com/](https://docs.ainestracloud.com/?utm_source=github&utm_medium=oss&utm_campaign=ainestra-cli)
+
+## Related Open-Source Tools
+
+- [ainestra-multimodal-mcp](https://github.com/AthrunChen/ainestra-multimodal-mcp) — MCP Server for unified image, video, music, 3D & model catalog tools
+- [ai-model-price-bench](https://github.com/AthrunChen/ai-model-price-bench) — Live multi-model pricing comparison, cache-savings estimator & TTFT benchmarker
+- [coding-agent-env-setup](https://github.com/AthrunChen/coding-agent-env-setup) — Unified config generator & env doctor for Claude Code, Codex, OpenCode, CCR, Cline & HyperFrames
+- [storyboard-asset-kit](https://github.com/AthrunChen/storyboard-asset-kit) — AI video storyboard, HTML timeline & batch asset CLI for HyperFrames, OpenMotion & Toonflow
