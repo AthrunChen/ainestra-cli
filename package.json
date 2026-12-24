@@ -1,0 +1,35 @@
+{
+  "name": "@ainestracloud/cli",
+  "version": "1.0.0",
+  "description": "One-command non-destructive configurator for Codex CLI/App, Claude Code, and Gemini CLI on Ainestra Cloud.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://ainestracloud.com/apps/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AthrunChen/ainestra-cli.git"
+  },
+  "keywords": [
+    "ainestra",
+    "codex-cli",
+    "claude-code",
+    "gemini-cli",
+    "ai-api-gateway",
+    "cli"
+  ],
+  "bin": {
+    "ainestra": "./bin/ainestra-cli.mjs",
+    "ainestra-setup": "./bin/ainestra-cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
