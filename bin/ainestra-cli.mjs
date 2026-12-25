@@ -47,7 +47,8 @@ Options:
   --verify          Call zero-cost GET /v1/models to verify API key connectivity
   -h, --help        Show this help message
 
-Docs: https://docs.ainestracloud.com/
+Get API Key: https://ainestracloud.com/?utm_source=github&utm_medium=oss&utm_campaign=ainestra-cli
+Docs: https://docs.ainestracloud.com/?utm_source=github&utm_medium=oss&utm_campaign=ainestra-cli
 `);
 }
 
@@ -64,6 +65,7 @@ async function main() {
   }
   if (!opts.key) {
     console.error("Missing API key. Pass --key <sk-...> or set AINESTRA_API_KEY.");
+    console.error("Get a unified API key: https://ainestracloud.com/?utm_source=github&utm_medium=oss&utm_campaign=ainestra-cli");
     process.exit(2);
   }
 
